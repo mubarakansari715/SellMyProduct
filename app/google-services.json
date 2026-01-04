@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "896051956940",
+    "project_id": "sellmyproduct-2ffe8",
+    "storage_bucket": "sellmyproduct-2ffe8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896051956940:android:1b68be72321fe6f83b0669",
+        "android_client_info": {
+          "package_name": "com.sellmyproduct"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFLECj4cQiOF17tSBxG4R_SiSA-KFyUko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
