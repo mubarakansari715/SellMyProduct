@@ -1,6 +1,5 @@
 package com.sellmyproduct.ui.forgotpassword
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -40,16 +39,17 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
-import com.sellmyproduct.R
+import com.airbnb.lottie.compose.LottieAnimation
+import com.airbnb.lottie.compose.LottieCompositionSpec
+import com.airbnb.lottie.compose.LottieConstants
+import com.airbnb.lottie.compose.rememberLottieComposition
 import com.sellmyproduct.ui.components.AnimatedAppLabel
 import com.sellmyproduct.ui.components.WavyBackground
 import com.sellmyproduct.ui.theme.Background
@@ -124,12 +124,14 @@ fun ForgotPasswordContent(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(16.dp)
                 ) {
-                    // E-commerce Logo - Always visible
-                    Image(
-                        painter = painterResource(id = R.drawable.ic_ecommerce_logo),
-                        contentDescription = "E-commerce Logo",
-                        modifier = Modifier.size(100.dp),
-                        contentScale = ContentScale.Fit
+                    // Lottie Animation - Always visible, infinite loop
+                    val composition by rememberLottieComposition(
+                        LottieCompositionSpec.Asset("shopping_girl.json")
+                    )
+                    LottieAnimation(
+                        composition = composition,
+                        iterations = LottieConstants.IterateForever,
+                        modifier = Modifier.size(100.dp)
                     )
                     
                     // Animated SellMyProduct label - Always show
